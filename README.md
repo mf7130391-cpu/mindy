@@ -1,0 +1,2 @@
+# mindy
+ZYGY voice assistant
